@@ -41,17 +41,19 @@ lab2/
 
 ## Git и GitHub Pages
 
-В папке нет локального репозитория, потому что на этой машине не установлен Git.
-Команды для публикации (выполнять из папки `lab2`, когда Git будет установлен):
+Проект загружен на GitHub, страница опубликована:
+
+- репозиторий: https://github.com/nikitabacun14-creator/orion-lab2
+- GitHub Pages: https://nikitabacun14-creator.github.io/orion-lab2/
+
+Pages настроен на ветку `main`, папка `/` (корень репозитория), поэтому `index.html`
+из корня становится главной страницей сайта.
+
+Обновление после правок:
 
 ```bash
-git init
 git add .
-git commit -m "Лабораторная работа 2: вёрстка по БЭМ"
-git branch -M main
-git remote add origin https://github.com/<логин>/orion-lab2.git
-git push -u origin main
+git commit -m "правки вёрстки"
+git push
 ```
 
-Затем на GitHub: **Settings → Pages → Source: Deploy from a branch → main / (root) → Save**.
-Сайт откроется по адресу `https://<логин>.github.io/orion-lab2/`.
