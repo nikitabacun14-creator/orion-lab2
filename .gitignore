@@ -1,0 +1,7 @@
+# служебные файлы ОС и редактора
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# VS Code
+.vscode/

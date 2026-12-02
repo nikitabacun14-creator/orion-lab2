@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Обсерватория «Орион» — наблюдения за звёздным небом</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Unbounded:wght@400;600;700&family=Manrope:wght@400;500;700&display=swap" rel="stylesheet">
+
+    <link rel="stylesheet" href="css/reset.css">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body class="page">
+
+    <!-- ===== Шапка ===== -->
+    <header class="header">
+        <div class="header__inner">
+            <a class="logo" href="#top">
+                <span class="logo__dot"></span>
+                <span class="logo__text">Орион</span>
+            </a>
+
+            <nav class="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a class="nav__link" href="#about">О нас</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#gallery">Галерея</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#events">Наблюдения</a></li>
+                    <li class="nav__item"><a class="nav__link" href="#contacts">Контакты</a></li>
+                </ul>
+            </nav>
+        </div>
+    </header>
+
+    <main>
+
+        <!-- ===== Первый экран ===== -->
+        <section class="hero" id="top">
+            <div class="hero__inner">
+                <p class="hero__label">любительская астрономия · Омск</p>
+                <h1 class="hero__title">Смотрим на звёзды вместе</h1>
+                <p class="hero__text">
+                    Обсерватория «Орион» — это небольшая группа студентов, которая собирается
+                    за городом с телескопами. Показываем Луну, кольца Сатурна и туманности
+                    всем, кому интересно.
+                </p>
+                <div class="hero__actions">
+                    <a class="button button--main" href="#events">Ближайший выезд</a>
+                    <a class="button button--ghost" href="#about">Подробнее</a>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== О нас ===== -->
+        <section class="about" id="about">
+            <div class="section-inner">
+                <h2 class="section-title">Чем мы занимаемся</h2>
+
+                <div class="about__grid">
+                    <article class="card">
+                        <p class="card__num">01</p>
+                        <h3 class="card__title">Выездные наблюдения</h3>
+                        <p class="card__text">
+                            Раз в две недели выезжаем за город, где небо темнее.
+                            Берём два телескопа и бинокли.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <p class="card__num">02</p>
+                        <h3 class="card__title">Астрофотография</h3>
+                        <p class="card__text">
+                            Учимся снимать Луну и яркие объекты на обычную камеру
+                            и фотоаппарат с длинной выдержкой.
+                        </p>
+                    </article>
+
+                    <article class="card">
+                        <p class="card__num">03</p>
+                        <h3 class="card__title">Лекции для новичков</h3>
+                        <p class="card__text">
+                            Рассказываем, как найти созвездия, что такое звёздная
+                            величина и как выбрать первый телескоп.
+                        </p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Галерея ===== -->
+        <section class="gallery" id="gallery">
+            <div class="section-inner">
+                <h2 class="section-title section-title--light">Наши кадры</h2>
+                <p class="gallery__text">Всё снято участниками клуба на любительскую технику.</p>
+
+                <div class="gallery__grid">
+                    <figure class="photo">
+                        <img class="photo__img" src="img/saturn.jpg" alt="Сатурн с кольцами">
+                        <figcaption class="photo__caption">Сатурн, телескоп 150 мм</figcaption>
+                    </figure>
+
+                    <figure class="photo">
+                        <img class="photo__img" src="img/luna.jpg" alt="Луна крупным планом">
+                        <figcaption class="photo__caption">Луна в первой четверти</figcaption>
+                    </figure>
+
+                    <figure class="photo">
+                        <img class="photo__img" src="img/teleskop.jpg" alt="Телескоп в поле ночью">
+                        <figcaption class="photo__caption">Подготовка к наблюдениям</figcaption>
+                    </figure>
+
+                    <figure class="photo">
+                        <img class="photo__img" src="img/planety.jpg" alt="Планеты Солнечной системы">
+                        <figcaption class="photo__caption">Планеты земной группы</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </section>
+
+        <!-- ===== Расписание ===== -->
+        <section class="events" id="events">
+            <div class="section-inner">
+                <h2 class="section-title">Ближайшие наблюдения</h2>
+                <p class="events__text">Участие бесплатное, нужна только тёплая одежда.</p>
+
+                <div class="events__table-wrap">
+                    <table class="events-table">
+                        <thead class="events-table__head">
+                            <tr>
+                                <th class="events-table__cell">Дата</th>
+                                <th class="events-table__cell">Время</th>
+                                <th class="events-table__cell">Объект</th>
+                                <th class="events-table__cell">Место</th>
+                            </tr>
+                        </thead>
+                        <tbody>
+                            <tr class="events-table__row">
+                                <td class="events-table__cell">12.12</td>
+                                <td class="events-table__cell">20:00</td>
+                                <td class="events-table__cell">Луна и Юпитер</td>
+                                <td class="events-table__cell">Набережная</td>
+                            </tr>
+                            <tr class="events-table__row">
+                                <td class="events-table__cell">19.12</td>
+                                <td class="events-table__cell">21:30</td>
+                                <td class="events-table__cell">Туманность Ориона</td>
+                                <td class="events-table__cell">Поле за городом</td>
+                            </tr>
+                            <tr class="events-table__row">
+                                <td class="events-table__cell">26.12</td>
+                                <td class="events-table__cell">19:00</td>
+                                <td class="events-table__cell">Сатурн</td>
+                                <td class="events-table__cell">Обсерватория</td>
+                            </tr>
+                            <tr class="events-table__row">
+                                <td class="events-table__cell">09.01</td>
+                                <td class="events-table__cell">20:30</td>
+                                <td class="events-table__cell">Плеяды и Марс</td>
+                                <td class="events-table__cell">Поле за городом</td>
+                            </tr>
+                        </tbody>
+                    </table>
+                </div>
+            </div>
+        </section>
+
+    </main>
+
+    <!-- ===== Подвал ===== -->
+    <footer class="footer" id="contacts">
+        <div class="section-inner footer__inner">
+            <div class="footer__col">
+                <p class="footer__logo">Орион</p>
+                <p class="footer__note">Клуб любителей астрономии, Омск</p>
+            </div>
+
+            <div class="footer__col">
+                <p class="footer__title">Связаться</p>
+                <ul class="footer__list">
+                    <li class="footer__item"><a class="footer__link" href="mailto:orion.club@example.com">orion.club@example.com</a></li>
+                    <li class="footer__item"><a class="footer__link" href="tel:+79000000000">+7 900 000-00-00</a></li>
+                </ul>
+            </div>
+
+            <div class="footer__col">
+                <p class="footer__title">Полезное</p>
+                <ul class="footer__list">
+                    <li class="footer__item"><a class="footer__link" href="https://www.astrotime.ru/" target="_blank" rel="noopener">Карта звёздного неба</a></li>
+                    <li class="footer__item"><a class="footer__link" href="#top">Наверх</a></li>
+                </ul>
+            </div>
+        </div>
+
+        <p class="footer__copy">Лабораторная работа №2 — вёрстка по БЭМ. ОмГТУ, 2026.</p>
+    </footer>
+
+</body>
+</html>
